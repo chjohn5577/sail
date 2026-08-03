@@ -1,4 +1,5 @@
 pub mod barrier;
+pub mod bernoulli_sample;
 pub mod catalog_command;
 pub mod coalesce;
 pub mod data_source;
